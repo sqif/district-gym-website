@@ -1,0 +1,8 @@
+{
+  "name": "district-gym-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page for District Gym, Wadi Al Safa 2, Liwan, Dubai (static site, Tailwind CSS)",
+  "scripts": { "build": "python3 build.py" },
+  "devDependencies": { "@fontsource/sarpanch": "^5.0.0", "tailwindcss": "3.4.17" }
+}
