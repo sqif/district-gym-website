@@ -2,6 +2,8 @@
 
 A one-page website for **District Gym** in Wadi Al Safa 2, Liwan, Dubai. It has a hero, about and facilities, three programs, a photo gallery, Google reviews, membership prices in AED, an enquiry form and a map. The look is dark with the gym's blue (`#03B6FC`) and the Sarpanch font.
 
+> Designed and directed by Saifeldin Badran. Code written with AI assistance from Claude (Anthropic). See [Credits](#credits).
+
 > **Concept / portfolio sample.** Built to show the gym what a website could look like. It is not the official site until the gym approves it. The gym's name, logo, photos and public Google reviews belong to the gym, so keep this repository private.
 
 ## What is on the page
@@ -26,6 +28,19 @@ A one-page website for **District Gym** in Wadi Al Safa 2, Liwan, Dubai. It has 
 6. **Production build.** The CDN scripts were replaced with a compiled CSS file (`site/styles.css`) and fonts hosted in the project, so the page loads fast and works without third-party scripts.
 7. **Testing.** Rendered at phone, tablet and desktop widths (360 to 1440 px wide) with no sideways scrolling. The form was tested with success, failure, spam and missing-key cases, plus the gallery viewer, menu and links.
 8. **Pitch material.** A printable one-page mockup, a homepage screenshot and a QR card linking to a short walkthrough video were made from the finished page (kept outside this repo).
+
+## Credits
+
+**Designed and directed by Saifeldin Badran. Built with AI assistance from Claude (Anthropic).**
+
+What I did:
+- Chose the business and the goal: a portfolio sample for a real local gym, and a possible pitch to the owner.
+- Supplied the content: prices, phone number, address, Google reviews, the gym's photo and logo, and what the gym does and does not offer.
+- Made the design decisions: the blue theme from the logo, the Eurostile-style lettering, the three zones, the walk-in versus booking rules, and the page sections.
+- Reviewed each version and asked for changes until it matched the gym.
+- Got the gym owner's permission to use the name, logo, photos and reviews.
+
+What Claude did: wrote the HTML, Tailwind CSS, JavaScript and build script, set up the form, SEO and deploy files, and helped test it.
 
 ## Folders
 
